@@ -1,0 +1,30 @@
+body {
+    background-color: #fffbf2;
+    color: #706038;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 25px 8%;
+}
+
+nav a {
+    color: #76572C;
+    text-decoration: none;
+    margin-right: 25px;
+}
+
+.interests {
+    padding: 80px 8%;
+}
+
+.interests h1 {
+    color: #706038;
+    font-size: 36px;
+}
+
+.interests p {
+    color: #6C5E3C;
+    font-size: 18px;
+    line-height: 1.8;
+}
